@@ -10,7 +10,7 @@ An evidence-based FinTech prompt engineering portfolio demonstrating zero-shot A
 **Student:** chhavi
 **Student ID:** 2620992567
 **Academic Session:** 2026–2027  
-**AI Tool/Model:** [Tool and model used]  
+**AI Tool/Model:** chat GPT
 **Status:** Educational Prototype
 
 ---
