@@ -308,8 +308,8 @@ This project follows these principles:
 
 ## 13. Author
 
-**Student Name:** [Your Name]  
-**Student ID:** [Your ID]  
+**Student Name:** CHHAVI 
+**Student ID:** 2620992567
 **Program:** BBA FinTech  
 **University:** Chitkara University
 
